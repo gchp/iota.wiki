@@ -71,7 +71,7 @@ To give an example in the case of a Word object:
                 _ _ _ f o o _
                     B S   E A
 ```
-(where B=Before, S=Same, E=End, and A=After)
+(where B=Before, S=Start, E=End, and A=After)
 
 Line objects provide a slightly more subtle case (working with the
 second line):
